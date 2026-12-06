@@ -33,6 +33,8 @@ I am a **PhD student at the University of Utah**, advised by Professor [Kenneth 
 
 Before Utah, I completed my undergraduate degree at [Colby College](https://www.colby.edu/), where I conducted AI and assistive robotics research at the Davis Institute for Artificial Intelligence and the INSITE Lab. I'm always open to collaborations on agents, both on screens and in the physical world.
 
+Outside the lab I cook and bake, mostly plated dinners, sourdough and laminated pastry. Some of it ends up in the [kitchen]({{ '/kitchen/' | relative_url }}).
+
   </div>
 </section>
 
@@ -47,7 +49,12 @@ Before Utah, I completed my undergraduate degree at [Colby College](https://www.
   {% include notable_pubs.md %}
 </section>
 
+<section class="section" id="kitchen">
+  <h2 class="section-head"><span class="section-number">04</span>From the Kitchen<span class="aside"><a class="bracket" href="{{ '/kitchen/' | relative_url }}">[all dishes &rarr;]</a></span></h2>
+  {% include kitchen-strip.html %}
+</section>
+
 <section class="section" id="contact">
-  <h2 class="section-head"><span class="section-number">04</span>Contact</h2>
+  <h2 class="section-head"><span class="section-number">05</span>Contact</h2>
   {% include contact.md %}
 </section>

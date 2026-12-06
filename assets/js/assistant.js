@@ -196,6 +196,8 @@
     ['.topbar-nav a[href$="/publications/"]', 'nav-publications'],
     ['.topbar-nav a[href$="/services/"]', 'nav-services'],
     ['.topbar-nav a[href$="/cv/"]', 'nav-cv'],
+    ['.topbar-nav a[href$="/kitchen/"]', 'nav-kitchen'],
+    ['.dish', 'dish'],
     ['.pub-links a[href*="github"]', 'code'],
     ['.pub-links a[href*="huggingface"]', 'dataset'],
     ['.pub-links a[href*="arxiv"], .pub-links a[href*="aclanthology"], .pub-links a[href$=".pdf"]', 'paper'],

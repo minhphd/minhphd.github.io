@@ -61,6 +61,11 @@ hover:
     - "Services: where he reviews other people's agents. Judgmentally."
   nav-cv:
     - "Clicking this is the most productive thing you'll do today."
+  nav-kitchen:
+    - "The kitchen page. The only place his outputs are reliably edible."
+  dish:
+    - "Plated with tweezers. The same tweezers he uses to debug CUDA."
+    - "Reviewer 2 found the portion size \"insufficient for the claims made.\""
   phone:
     - "You can call. He's probably in a meeting with a GPU."
   email:
@@ -85,6 +90,11 @@ sections:
     - "Every reviewer on this list has, at some point, been Reviewer 2. Statistically."
   cv:
     - "A CV! The only document he's revised more than his papers."
+  kitchen:
+    - "The kitchen card. Click it and watch the whole site change outfits."
+  dishes:
+    - "Michelin-style plating. The stars are still under review."
+    - "Every one of these was eaten. Peer review is very fast in this kitchen."
 
 idle:
   - "Still here? I respect the patience. Most agents would have timed out by now."

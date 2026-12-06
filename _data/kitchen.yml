@@ -1,0 +1,48 @@
+# The kitchen collage, in display order. Photos live in assets/img/kitchen/.
+# width/height are the photo's pixel size (keeps the layout from jumping while images load).
+# featured: true puts a photo on the home page card (first three are used).
+
+- image: /assets/img/kitchen/pork-belly.jpg
+  title: Pork, glazed carrots
+  note: A swoosh of sauce, herbs and edible flowers.
+  width: 944
+  height: 1136
+  featured: true
+
+- image: /assets/img/kitchen/crispy-pork-belly.jpg
+  title: Crispy pork belly
+  note: Mushrooms, charred onion, a cucumber roll.
+  width: 928
+  height: 1152
+
+- image: /assets/img/kitchen/spinach-noodle-nest.jpg
+  title: Spinach, crispy noodle nest, burrata
+  note: Wilted spinach, roasted garlic, a nest of fried noodles.
+  width: 960
+  height: 1106
+  featured: true
+
+- image: /assets/img/kitchen/salmon-nori.jpg
+  title: Crispy-skin salmon, lemon butter
+  note: Shredded nori on top, a slice of lemon on the side.
+  width: 1008
+  height: 1060
+  featured: true
+
+- image: /assets/img/kitchen/grilled-chop.jpg
+  title: Grilled chop, carrot purée
+  note: Cilantro and lime to finish.
+  width: 928
+  height: 1152
+
+- image: /assets/img/kitchen/croissants.jpg
+  title: Croissants
+  note: Laminated by hand, one tray at a time.
+  width: 1024
+  height: 1030
+
+- image: /assets/img/kitchen/salmon-noodles.jpg
+  title: Salmon over noodles
+  note: Seared salmon, saucy noodles, a handful of nori.
+  width: 976
+  height: 1100

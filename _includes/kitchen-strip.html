@@ -1,0 +1,13 @@
+{% assign featured = site.data.kitchen | where: "featured", true %}
+<a class="kitchen-strip" href="{{ '/kitchen/' | relative_url }}">
+  <span class="kitchen-strip-photos">
+    {% for d in featured limit: 3 %}
+    <img src="{{ d.image | relative_url }}" alt="" loading="lazy">
+    {% endfor %}
+  </span>
+  <span class="kitchen-strip-text">
+    <span class="kitchen-strip-title">Cooking and baking, outside the lab.</span>
+    <span class="kitchen-strip-note">A few things I've cooked and baked lately, when I'm not training agents.</span>
+    <span class="k-button">Come on in <span aria-hidden="true">&rarr;</span></span>
+  </span>
+</a>

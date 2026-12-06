@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "en-US" }}"{% if page.theme %} class="theme-{{ page.theme }}"{% endif %}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -24,13 +24,22 @@
     <meta name="twitter:image" content="{{ site.avatar | absolute_url }}">
 
     <script>document.documentElement.classList.add('js');</script>
+    <script>
+      // Walking into or out of the kitchen gets a slower cross-fade, so the palette eases over instead of snapping.
+      addEventListener('pagereveal', function (e) {
+        var nav = window.navigation, from = nav && nav.activation && nav.activation.from;
+        if (!e.viewTransition || !from || !e.viewTransition.types) return;
+        var inKitchen = function (u) { try { return new URL(u).pathname.indexOf('/kitchen/') !== -1; } catch (_) { return false; } };
+        if (inKitchen(from.url) !== inKitchen(location.href)) e.viewTransition.types.add('mood');
+      });
+    </script>
     <link rel="canonical" href="{{ page.url | absolute_url }}"/>
     <link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="{% if page.theme == 'kitchen' %}#EDEEE3{% else %}#FBF8F3{% endif %}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600;700&family=Kalam:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@600;700&family=Kalam:wght@400&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
