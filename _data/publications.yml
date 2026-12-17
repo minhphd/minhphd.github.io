@@ -28,8 +28,8 @@ main:
 
   - title: "Don't Retrain, Remix: Adaptation of Web Agents using Mixture Hypernetworks"
     authors: Md Farhan Ishmam, <strong>Minh Pham Dinh</strong>, Kenneth Marino
-    conference_short: Preprint
-    conference: arXiv preprint arXiv:2610.22539, 2026.
+    conference_short: ICLR 2027
+    conference: International Conference on Learning Representations (ICLR), 2027.
     pdf: https://arxiv.org/abs/2610.22539
     website: https://webmix-hyper.github.io/
     code: https://github.com/sparklabutah/hyperweb
